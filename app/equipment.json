@@ -1,0 +1,52 @@
+[
+  {
+    "label": "5V4A",
+    "name": "5V4A",
+    "total": 10
+  },
+  {
+    "label": "hdmi",
+    "name": "hdmi",
+    "total": 10
+  },
+  {
+    "label": "jetson",
+    "name": "jetson",
+    "total": 10
+  },
+  {
+    "label": "microphone",
+    "name": "microphone",
+    "total": 10
+  },
+  {
+    "label": "pi",
+    "name": "pi",
+    "total": 10
+  },
+  {
+    "label": "screw_driver",
+    "name": "screw_driver",
+    "total": 10
+  },
+  {
+    "label": "sd-reader",
+    "name": "sd-reader",
+    "total": 10
+  },
+  {
+    "label": "speaker",
+    "name": "speaker",
+    "total": 10
+  },
+  {
+    "label": "usb-serial",
+    "name": "usb-serial",
+    "total": 10
+  },
+  {
+    "label": "web_camera",
+    "name": "web_camera",
+    "total": 10
+  }
+]

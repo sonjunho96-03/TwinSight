@@ -1,0 +1,6 @@
+{
+  "team": "twinsight",
+  "broker": "d3-g.example.invalid",
+  "aig": "operator@ai-g.example.invalid",
+  "aig_model": "/opt/twinsight/models/part_s_v2_quantized/"
+}

@@ -1,0 +1,65 @@
+# Local authentication, board addresses and host-specific overrides
+.env
+.env.*
+config.json
+*.local
+*.pem
+*.p12
+*.key
+*.pub
+id_ed25519*
+id_rsa*
+known_hosts*
+.ssh/
+secrets/
+
+# SQLite, database sidecars and operator exports
+*.sqlite*
+*.db
+*.db-*
+*.sql
+*.log
+backups/
+*.bak
+
+# Training data, model artifacts and board SDKs
+/benchmarks/local/
+**/*.local/
+datasets/
+yolo_data/
+models/
+runs/
+calib/
+*_quantized/
+*.pt
+*.pth
+*.onnx
+*.bin
+*.so
+*.tflite
+*.zip
+*.tar*
+*.7z
+
+# Camera captures and unreviewed recordings
+captures/
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+!/docs/media/twinsight-demo.mp4
+
+# Local tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
