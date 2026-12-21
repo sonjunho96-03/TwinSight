@@ -8,7 +8,7 @@
 
 TwinSight는 검수대에서 인식한 품목과 수량을 로그인한 사람의 대여 기록에 연결합니다. 사용자는 반납할 장비를 확인하고, 관리자는 대여 시각과 반납 예정일, 미반납 수량을 한 화면에서 조회합니다.
 
-**[▶ 실제 시연 영상 · 1분 25초](docs/media/twinsight-demo.mp4)**　·　[보드 연결 가이드](docs/hardware.md)　·　[검증 결과와 그래프](docs/validation.md)　·　[구현과 문제 해결](docs/engineering.md)
+**[▶ 실제 시연 영상 · 1분 25초](docs/media/twinsight-demo.mp4)**　·　[보드 연결 가이드](docs/hardware.md)　·　[검증 결과와 그래프](docs/validation.md)　·　[구현과 문제 해결](docs/engineering.md)　·　[팀원과 역할](#team)
 
 [![카메라 두 대로 웹캠과 Raspberry Pi를 각각 인식하고 두 장비를 한 사람의 대여 목록에 추가한 실제 시연 화면](docs/images/live.png)](docs/media/twinsight-demo.mp4)
 
@@ -94,8 +94,21 @@ flowchart LR
 | [app/dashboard.js](app/dashboard.js) · [장비 목록](app/equipment.json) | 웹 인터페이스와 초기 재고 |
 | [benchmarks](benchmarks/) | 비교 실험 스크립트, 수치와 그래프 |
 
-**온디바이스 AI SW개발 7조 · 2026년 12월**
+<a id="team"></a>
 
-팀 프로젝트를 마친 뒤 최종 구현본을 모아 Git으로 관리하기 시작했습니다. 최초 커밋에는 팀이 함께 만든 코드와 공유용 정리 작업이 포함됩니다. 개인별 기여는 커밋 수로 구분할 수 없습니다.
+## 7조 팀원과 역할 분담
+
+**온디바이스 AI SW개발 1기 · 2026년 12월**
+
+| 팀원 · GitHub | 담당 업무 | 주요 기여 |
+| --- | --- | --- |
+| **손준호**<br>[@sonjunho96-03](https://github.com/sonjunho96-03) | 기획 · 디자인 · 웹 개발 | 카메라 기반 장비 대여 방식을 제안하고 팀 로고와 웹 화면을 디자인했습니다. 회원가입·로그인과 반납 기한 관리를 구현하고 최종 발표를 맡았습니다. |
+| **엄태웅**<br>[@ruruo1385](https://github.com/ruruo1385) | 데이터 수집 · 시험 | 모델 학습과 시험에 필요한 장비 사진을 촬영했습니다. 시스템 요구사항을 정리하고 시험 과정과 결과를 문서로 남겼습니다. |
+| **이기범**<br>[@LeeKiBeom1](https://github.com/LeeKiBeom1) | 보드 연동 · 대여·반납 DB | 촬영대를 제작하고 두 Raspberry Pi와 D3-G를 MQTT로 연결했습니다. 장비별 대여·반납 내역을 기록하는 DB를 설계하고 구현했습니다. |
+| **홍성록**<br>[@rapagoo](https://github.com/rapagoo) | AI 모델 · 장비 탐지 | 사진을 가공해 YOLO 모델을 학습하고 AI-G용 모델을 양자화했습니다. 두 번째 카메라를 연동하고 탐지 오류의 원인과 해결 과정을 정리했습니다. |
+
+**DB 공동 작업** · 이기범이 설계한 대여·반납 기록에 손준호가 회원 정보와 반납 예정일을 연결했습니다. 관리자는 이 기록을 바탕으로 사용자별 미반납 장비와 연체 일수를 확인할 수 있습니다.
+
+팀이 함께 완성한 프로젝트를 발표 후 GitHub에 정리했습니다. 위 역할은 발표 자료와 팀 작업 기록을 기준으로 작성했습니다.
 
 이 저장소에는 운영 DB, 실습망 접속 정보, 모델 가중치, 학습 원본 사진, 보드 SDK를 포함하지 않았습니다. 실장비 구성에는 별도의 모델과 보드 환경이 필요합니다. [설치 및 실행](docs/hardware.md)과 [테스트 안내](docs/engineering.md#tests)를 참고하세요.
